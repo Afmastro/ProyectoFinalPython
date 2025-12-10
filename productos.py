@@ -32,7 +32,7 @@ def menu():
 
         if opcion == "1":
             nombre = input("Nombre: ").title()
-            descripcion = input("Descripción: ").title()
+            descripcion = input("Descripción: ")
             try:
                 cantidad = int(input("Cantidad: "))
                 precio = float(input("Precio: "))
@@ -48,13 +48,13 @@ def menu():
             input("Presione Enter para continuar...")  # pausa tras visualizar
 
         elif opcion == "3":
-            id_prod = input("ID del producto a actualizar: ").int()
+            id_prod = input("ID del producto a actualizar: ")
             if not id_prod.isdigit():
                 print(Fore.RED + "❌ Debe ingresar un número válido para el ID.")
                 continue
             id_prod = int(id_prod)
             nombre = input("Nuevo nombre (dejar vacío para no cambiar): ").title()
-            descripcion = input("Nueva descripción (dejar vacío para no cambiar): ").title()
+            descripcion = input("Nueva descripción (dejar vacío para no cambiar): ")
 
             cantidad_input = input("Nueva cantidad (dejar vacío para no cambiar): ").strip()
             cantidad = int(cantidad_input) if cantidad_input.isdigit() else None
